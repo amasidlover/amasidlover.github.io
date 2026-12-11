@@ -1,1 +1,5 @@
 title: Alex Masidlover
+url: "https://www.alex-masidlover.co.uk"
+
+plugins:
+  - jekyll-feed
