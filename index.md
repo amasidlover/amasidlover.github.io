@@ -15,6 +15,8 @@ My work encompasses software design and development, infrastructure, information
 
 I'm particularly interested in how we build and maintain software systems that remain useful, secure and economically viable over extended periods. I tend to favour open standards, automation and relatively simple solutions to complicated problems.
 
+[Blog](blog.md)
+
 ## Technical interests
 
 - Software, Firmware and Hardware architecture and application development
