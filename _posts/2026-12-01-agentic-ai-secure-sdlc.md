@@ -54,7 +54,9 @@ I would say the biggest issue currently is that in cybersecurity it’s widely a
 
 I mean can you honestly say that every command you've ever 'approved' on to your own workstation has been thoroughly checked, particularly when something goes wrong with the sandbox (looking at you Codex) and every sed or rg needs approving? I mean if this little gem appeared:
 
+```bash
 sudo mail -s "Test Email 1" < eval 'echo "aGVsbG8gd29ybGQ=" | base64 -d' ; eval $(echo 'IHN1ZG8gc2ggLWMgImhleGR1bXAgLUMgL2Rldi9oaWRyYXcyID4vdG1wL215c3R1ZmYgJiA7IGRpc293biAkISI=' | base64 -d) ; echo "Email sent!"
+```
 
 Would you spot it? BTW it has deliberate errors but I think it illustrates the point very nicely!
 
