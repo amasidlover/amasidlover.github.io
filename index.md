@@ -3,7 +3,7 @@ layout: default
 title: Alex Masidlover
 ---
 
-# About Me
+# Alex Masidlover
 
 Technical Director | Software and Systems Engineering
 
